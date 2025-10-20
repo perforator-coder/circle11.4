@@ -11,6 +11,10 @@ namespace circle11._4
         private double rad;
         private bool error;
 
+        public Rad(int input_rad) { 
+            Radius = input_rad
+        }
+
         public double Radius {
             get { return rad; }
             set

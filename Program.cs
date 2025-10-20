@@ -10,13 +10,8 @@ namespace circle11._4
     {
         static void Main(string[] args)
         {
-            Rad Input_class = new Rad();
-            Console.Write("Введите радиус круга:");
-            if (int.TryParse(Console.ReadLine(), out int input_rad) == false) {
-                Console.WriteLine("Ошибка:Не корректный ввод.");
-                return;
-            }
-            Input_class.Radius = input_rad;
+            Rad Input_class = new Rad(5);
+
             Input_class.Radis();
         }
     }
